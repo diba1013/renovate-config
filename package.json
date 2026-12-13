@@ -12,7 +12,7 @@
 		"@commitlint/cli": "21.3.0",
 		"@commitlint/config-conventional": "21.3.0",
 		"@diba1013/linter": "0.20.0",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"eslint": "10.16.0",
 		"husky": "9.1.7",
 		"lint-staged": "17.7.0",
